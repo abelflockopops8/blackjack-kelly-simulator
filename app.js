@@ -1,3 +1,5 @@
+'Imported web design'
+
 const $ = id => document.getElementById(id);
 let state = null, busy = false, skip = false, warnings = {bet:true, action:true};
 let pending = null, tab = 'bankroll', botRunning = false;
